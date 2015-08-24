@@ -5,7 +5,7 @@
 Тогда  представляю вам:
 ####   Vk Music Discovery ####
 
-![Главное окно](https://github.com/Van0SS/VkMusicDiscovery/master/Pics/MainForm.png)
+![Главное окно](https://github.com/Van0SS/VkMusicDiscovery/blob/master/Pics/MainForm.png)
 
 В Vk Music Discovery можно:
 -Скачивать много новой музыки.
