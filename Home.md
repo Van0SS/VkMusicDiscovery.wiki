@@ -5,6 +5,8 @@
 Тогда  представляю вам:
 ####   Vk Music Discovery ####
 
+![Главное окно](https://github.com/Van0SS/VkMusicDiscovery/Pics/MainForm.png)
+
 В Vk Music Discovery можно:
 -Скачивать много новой музыки.
 -Блокировать песни/исполнителей, чтоб музыка была действительно новая.
