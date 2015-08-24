@@ -3,8 +3,7 @@
 К тому же любите когда можно слушать песни вперемешку, а не одного исполнителя?
 
 Тогда  представляю вам:
-###   Vk Music Discovery ###
-
+####   Vk Music Discovery ####
 ![Главное окно](https://github.com/Van0SS/VkMusicDiscovery/blob/master/Pics/MainForm.png)
 
 В Vk Music Discovery можно:
